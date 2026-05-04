@@ -1,0 +1,50 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "_ttEgecdM027q5ch8K5or"
+uri = "file://artifacts/khang-restaurant/public/images/dimsum_1.jpg"
+type = "image"
+title = "Dim sum dumplings bamboo steamer basket high quality food photography"
+
+[[outputs]]
+id = "oP4YDsB6CexG7qlB3Ic7j"
+uri = "file://artifacts/khang-restaurant/public/images/dimsum_2.jpg"
+type = "image"
+title = "Dim sum dumplings bamboo steamer basket high quality food photography"
+
+[[outputs]]
+id = "aYn4oVMlCZ8XdconPEFAR"
+uri = "file://artifacts/khang-restaurant/public/images/dimsum_3.jpg"
+type = "image"
+title = "Dim sum dumplings bamboo steamer basket high quality food photography"
+
+[[outputs]]
+id = "OV8RWMF8vD4Nf64yktuga"
+uri = "file://artifacts/khang-restaurant/public/images/dimsum_4.jpg"
+type = "image"
+title = "Dim sum dumplings bamboo steamer basket high quality food photography"
+
+[[outputs]]
+id = "BNxbJYqxA7nMGFhN9tX5c"
+uri = "file://artifacts/khang-restaurant/public/images/noodles_1.jpg"
+type = "image"
+title = "Chinese noodles soup bowl chopsticks high quality food photography"
+
+[[outputs]]
+id = "6ehKML5pysNvQr1DtN9x2"
+uri = "file://artifacts/khang-restaurant/public/images/noodles_2.jpg"
+type = "image"
+title = "Chinese noodles soup bowl chopsticks high quality food photography"
+
+[[outputs]]
+id = "XsExJQ7MmKpYP3QpDDoYl"
+uri = "file://artifacts/khang-restaurant/public/images/noodles_3.jpg"
+type = "image"
+title = "Chinese noodles soup bowl chopsticks high quality food photography"
+
+[[outputs]]
+id = "6Sifkls5LaXb9hRIzFYn_"
+uri = "file://artifacts/khang-restaurant/public/images/noodles_4.jpg"
+type = "image"
+title = "Chinese noodles soup bowl chopsticks high quality food photography"
